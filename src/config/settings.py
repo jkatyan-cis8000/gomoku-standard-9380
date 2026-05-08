@@ -1,0 +1,2 @@
+BOARD_SIZE: int = 15
+WINNING_LINE: int = 5
