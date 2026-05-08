@@ -67,7 +67,7 @@ def check_layer_dependencies() -> list[str]:
             if module in STDLIB_MODULES:
                 continue
             
-            # Only check internal imports
+            # Only check internal imports from allowed layers
             if module in LAYER_IMPORTS and module not in allowed:
                 errors.append(
                     f"{py_file.relative_to(SRC_DIR)}: invalid import '{module}' "
